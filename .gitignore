@@ -17,6 +17,12 @@ config.production.yaml
 portainer-stack.yml
 *.pem
 *.key
+# age / sops identity files
+*.agekey
+age-key*.txt
+keys.txt
+.sops/age/
+sops/age/
 
 # IDE
 .idea/
